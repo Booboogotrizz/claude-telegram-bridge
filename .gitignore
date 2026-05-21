@@ -1,0 +1,29 @@
+# Secrets
+config.json
+
+# Runtime state
+pending/
+sent/
+*.log
+session-map.json
+active-forks.json
+latest-session.txt
+telegram-offset.txt
+pinned-target.json
+daemon.stdout.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

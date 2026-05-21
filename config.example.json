@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy this file to config.json and fill in your values. config.json is gitignored.",
+  "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+  "bot_username": "your_bot_username",
+  "allowed_chat_ids": [123456789],
+  "default_chat_id": 123456789,
+  "idle_threshold_seconds": 120,
+  "poll_interval_seconds": 30,
+  "require_windows_idle": true,
+  "quiet_hours_start": "23:00",
+  "quiet_hours_end": "07:00",
+  "fork_on_reply": false,
+  "vscode_uri_template": "vscode://anthropic.claude-code/open?session={session_id}",
+  "per_workspace_overrides": {}
+}
