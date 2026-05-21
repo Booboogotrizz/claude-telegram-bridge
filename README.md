@@ -34,7 +34,7 @@ A single chat thread on Telegram acts as the remote control surface for every Cl
 ## Install
 
 ```powershell
-git clone https://github.com/Booboogotrizz/claude-telegram-bridge
+git clone https://github.com/rngauf/claude-telegram-bridge
 cd claude-telegram-bridge
 pip install requests
 
